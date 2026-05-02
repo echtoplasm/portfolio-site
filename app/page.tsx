@@ -215,45 +215,44 @@ export default function Home() {
       </section>
 
 
+
       <section id="contact" className="max-w-4xl mx-auto px-8 py-16">
         <h2 className="text-3xl font-bold mb-6">Contact</h2>
-        <section id="contact" className="max-w-4xl mx-auto px-8 py-16">
-          <h2 className="text-3xl font-bold mb-6">Contact</h2>
-          <form action="https://formspree.io/f/mlgzgewl" method="POST" className="flex flex-col gap-4 max-w-lg mb-8">
-            <input
-              type="text"
-              name="name"
-              placeholder="Name"
-              required
-              className="bg-zinc-900 border border-zinc-800 rounded-lg px-4 py-2 text-zinc-50 placeholder-zinc-500 focus:outline-none focus:border-zinc-600"
-            />
-            <input
-              type="email"
-              name="email"
-              placeholder="Email"
-              required
-              className="bg-zinc-900 border border-zinc-800 rounded-lg px-4 py-2 text-zinc-50 placeholder-zinc-500 focus:outline-none focus:border-zinc-600"
-            />
-            <textarea
-              name="message"
-              placeholder="Message"
-              rows={4}
-              required
-              className="bg-zinc-900 border border-zinc-800 rounded-lg px-4 py-2 text-zinc-50 placeholder-zinc-500 focus:outline-none focus:border-zinc-600"
-            />
-            <button type="submit" className="bg-orange-700 text-zinc-50 rounded-lg px-6 py-2 hover:bg-orange-600 transition w-fit">
-              Send →
-            </button>
-          </form>
-          <div className="flex gap-6 text-zinc-400">
-            <a href="https://github.com/echtoplasm" className="hover:text-zinc-50 transition">GitHub</a>
-            <a href="mailto:zacharyamassey@gmail.com" className="hover:text-zinc-50 transition">Email</a>
-            <a href="https://www.linkedin.com/in/zachary-massey-5b8715259/" className="hover:text-zinc-50 transition">LinkedIn</a>
-            <a href="https://dev.to/echtoplasm" className="hover:text-zinc-50 transition">Dev.to</a>
-          </div>
-        </section>
-
+        <form action="https://formspree.io/f/mlgzgewl" method="POST" className="flex flex-col gap-4 max-w-lg mb-8">
+          <input
+            type="text"
+            name="name"
+            placeholder="Name"
+            required
+            className="bg-zinc-900 border border-zinc-800 rounded-lg px-4 py-2 text-zinc-50 placeholder-zinc-500 focus:outline-none focus:border-zinc-600"
+          />
+          <input
+            type="email"
+            name="email"
+            placeholder="Email"
+            required
+            className="bg-zinc-900 border border-zinc-800 rounded-lg px-4 py-2 text-zinc-50 placeholder-zinc-500 focus:outline-none focus:border-zinc-600"
+          />
+          <textarea
+            name="message"
+            placeholder="Message"
+            rows={4}
+            required
+            className="bg-zinc-900 border border-zinc-800 rounded-lg px-4 py-2 text-zinc-50 placeholder-zinc-500 focus:outline-none focus:border-zinc-600"
+          />
+          <button type="submit" className="bg-orange-700 text-zinc-50 rounded-lg px-6 py-2 hover:bg-orange-600 transition w-fit">
+            Send →
+          </button>
+        </form>
+        <div className="flex gap-6 text-zinc-400">
+          <a href="https://github.com/echtoplasm" className="hover:text-zinc-50 transition">GitHub</a>
+          <a href="mailto:zacharyamassey@gmail.com" className="hover:text-zinc-50 transition">Email</a>
+          <a href="https://www.linkedin.com/in/zachary-massey-5b8715259/" className="hover:text-zinc-50 transition">LinkedIn</a>
+          <a href="https://dev.to/echtoplasm" className="hover:text-zinc-50 transition">Dev.to</a>
+        </div>
       </section>
-    </main>
+
+
+    </main >
   )
 }
