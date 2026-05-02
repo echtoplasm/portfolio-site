@@ -132,6 +132,15 @@ export default function Home() {
         <p className="text-xl text-zinc-400">
           Systems programmer and full-stack developer building production applications
         </p>
+        <div className="mt-4">
+          <a
+            href="./fullstack-resume-zachary-massey.pdf"
+            download
+            className="bg-orange-700 rounded-lg p-2 transition mt-4" 
+          >
+            Resume ↓
+          </a>
+        </div>
       </section>
 
 
