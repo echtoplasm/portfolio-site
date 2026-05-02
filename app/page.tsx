@@ -134,9 +134,9 @@ export default function Home() {
         </p>
         <div className="mt-4">
           <a
-            href="../public/fullstack-resume-zachary-massey.pdf"
+            href="/fullstack-resume-zachary-massey.pdf"
             download
-            className="bg-orange-700 rounded-lg p-2 transition mt-4" 
+            className="bg-orange-700 rounded-lg p-2 transition mt-4"
           >
             Resume ↓
           </a>
